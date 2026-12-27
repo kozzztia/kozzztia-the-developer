@@ -20,7 +20,7 @@ class SiteExportTest extends TestCase
         $this->artisan('site:export', ['--url' => 'https://example.netlify.app'])->assertSuccessful();
 
         $home = File::get($dist.'/index.html');
-        $this->assertStringContainsString('action="/.netlify/functions/contact"', $home);
+        $this->assertStringContainsString('action="/api/contact"', $home);
         $this->assertStringContainsString('https://example.netlify.app/projects', $home);
         $this->assertStringNotContainsString('localhost', $home);
         $this->assertStringNotContainsString('_token', $home);

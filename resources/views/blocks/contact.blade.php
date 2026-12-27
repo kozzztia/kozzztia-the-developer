@@ -8,7 +8,7 @@
 
     <form class="contact__form" method="post" name="contact" data-contact
           @if ($static)
-              action="/.netlify/functions/contact"
+              action="/api/contact"
           @else
               action="{{ route('contact') }}"
           @endif>

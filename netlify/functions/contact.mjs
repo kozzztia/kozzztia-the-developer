@@ -1,8 +1,13 @@
 /**
  * Приймає форму зі сайту й одразу пересилає її в Telegram.
- * Адреса: /.netlify/functions/contact
  * TELEGRAM_BOT_TOKEN і TELEGRAM_CHAT_ID задаються в кабінеті Netlify: Environment variables.
  */
+// Не більше 5 відправок за 3 хвилини з однієї IP-адреси: далі Netlify сам відповідає 429.
+export const config = {
+    path: '/api/contact',
+    rateLimit: { windowLimit: 5, windowSize: 180, aggregateBy: ['ip', 'domain'] },
+};
+
 const LIMITS = { name: 100, email: 200, message: 5000 };
 
 export default async (request) => {
