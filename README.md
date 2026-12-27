@@ -51,7 +51,7 @@ php artisan admin:create
 4. `php artisan telegram:connect` покаже рядок `TELEGRAM_CHAT_ID=…`, його теж у `.env`.
 5. Запустіть команду ще раз: бот напише вам.
 
-На готовому сайті заявки приймає Netlify, а в Telegram їх пересилає `netlify/functions/notify-telegram.mjs`. Додайте ті самі два ключі на Netlify: Project configuration → Environment variables, і зробіть новий деплой.
+На готовому сайті заявки приймає Netlify, а в Telegram їх пересилає `netlify/functions/submission-created.mjs`. Додайте ті самі два ключі на Netlify: Project configuration → Environment variables, і зробіть новий деплой.
 
 ## Деплой
 
