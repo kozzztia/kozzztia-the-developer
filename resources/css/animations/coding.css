@@ -1,0 +1,48 @@
+/* шари coding-1.svg … з public/assets/svg/animation */
+.coding__1 {
+    animation: coding1 3s ease-in-out infinite alternate;
+    opacity: 0.85;
+    scale: 1.1;
+}
+
+@keyframes coding1 {
+    from {
+        opacity: 0.5;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.coding__2 {
+    transform: scale(1);
+    animation: coding2 6s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 1px var(--mint));
+}
+
+@keyframes coding2 {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.2);
+    }
+}
+
+.coding__3 {
+    animation: coding3 3s ease-in-out infinite alternate;
+}
+
+.coding__4 {
+    transform: translateX(0);
+    animation: coding4 3s ease-in-out infinite alternate;
+}
+
+@keyframes coding4 {
+    from {
+        transform: translateX(-5%) rotate(1deg);
+    }
+    to {
+        transform: translateX(5%) rotate(-1deg);
+    }
+}

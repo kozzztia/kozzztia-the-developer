@@ -1,0 +1,89 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: clip;
+}
+
+html {
+    background: var(--ink);
+}
+
+main {
+    flex: 1;
+    overflow-x: clip;
+    width: 100%;
+    max-width: calc(var(--content) + var(--gutter) * 2);
+    margin-inline: auto;
+    padding: 0 var(--gutter) var(--section);
+}
+
+main > * + * {
+    margin-top: var(--section);
+}
+
+.section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 32px;
+    margin-bottom: 32px;
+}
+
+.section-head p {
+    color: var(--text-soft);
+}
+
+.page-head {
+    display: grid;
+    gap: 28px;
+    padding-top: clamp(32px, 5vw, 64px);
+}
+
+.page-head + * {
+    margin-top: 40px;
+}
+
+.hobbies {
+    display: grid;
+    grid-template-columns: 1fr 2.2fr;
+    gap: 24px 32px;
+}
+
+@media (max-width: 900px) {
+    .hobbies {
+        grid-template-columns: 1fr;
+    }
+}
+
+.icon {
+    width: 1.5em;
+    height: 1.5em;
+    fill: currentColor;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 20;
+    top: 8px;
+    left: 8px;
+    padding: 10px 16px;
+    border-radius: var(--radius-small);
+    background: var(--mint);
+    color: var(--ink);
+    translate: 0 -200%;
+}
+
+.skip-link:focus {
+    translate: 0;
+}

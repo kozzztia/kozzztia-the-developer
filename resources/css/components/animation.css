@@ -1,0 +1,28 @@
+.animation {
+    position: relative;
+    width: 100%;
+    aspect-ratio: var(--ratio);
+    user-select: none;
+}
+
+.animation img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Рух іде лише тоді, коли анімацію видно (див. js/blocks/reveal.js). */
+.js .animation:not(.is-visible) img {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animation img {
+        animation: none !important;
+        opacity: 1 !important;
+        scale: 1 !important;
+        transform: none !important;
+    }
+}

@@ -1,0 +1,32 @@
+.animation-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.animation-gallery__item {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    padding: clamp(20px, 5vw, 56px);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.animation-gallery__item .animation {
+    max-width: 380px;
+}
+
+.animation-gallery__item--wide {
+    grid-column: 1 / -1;
+}
+
+.animation-gallery__item--wide .animation {
+    max-width: 560px;
+}
+
+@media (max-width: 600px) {
+    .animation-gallery {
+        grid-template-columns: 1fr;
+    }
+}

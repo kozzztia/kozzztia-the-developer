@@ -1,0 +1,33 @@
+.text-with-animation {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 40px clamp(40px, 7vw, 96px);
+}
+
+.text-with-animation__text {
+    display: grid;
+    justify-items: start;
+    gap: 24px;
+}
+
+.text-with-animation--reverse {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.text-with-animation--reverse .animation {
+    order: -1;
+}
+
+@media (max-width: 900px) {
+    .text-with-animation,
+    .text-with-animation--reverse {
+        grid-template-columns: 1fr;
+    }
+
+    .text-with-animation .animation {
+        order: 0;
+        max-width: 380px;
+        margin-inline: auto;
+    }
+}

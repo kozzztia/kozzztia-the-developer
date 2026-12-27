@@ -1,0 +1,31 @@
+.field {
+    display: grid;
+    gap: 8px;
+}
+
+.field > span {
+    font-weight: 700;
+}
+
+.field :is(input, textarea, select) {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #3d6d64;
+    border-radius: var(--radius-small);
+    background: var(--ink);
+    transition: border-color 0.2s;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field :is(input, textarea, select):focus {
+    border-color: var(--mint);
+    outline: 1px solid var(--mint);
+    outline-offset: 0;
+}
+
+.field__error {
+    color: var(--danger);
+}

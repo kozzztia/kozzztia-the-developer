@@ -1,0 +1,26 @@
+.project-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-filter button {
+    min-height: 44px;
+    padding: 8px 18px;
+    border: 1px solid #2d5a52;
+    border-radius: var(--radius-small);
+    background: var(--ink);
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.project-filter button:hover {
+    border-color: var(--mint);
+}
+
+.project-filter button[aria-pressed='true'] {
+    border-color: var(--mint);
+    background: var(--mint);
+    font-weight: 700;
+    color: var(--ink);
+}

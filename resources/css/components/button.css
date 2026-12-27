@@ -1,0 +1,82 @@
+.button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 12px 26px;
+    border: 1px solid var(--mint);
+    border-radius: var(--radius-small);
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.25s 0.15s, scale 0.15s;
+}
+
+.button:active {
+    scale: 0.96;
+}
+
+/*
+ * Навскісна смуга з розмитими краями: заходить зліва й заливає кнопку,
+ * а коли мишка йде, виїжджає праворуч.
+ */
+.button::before {
+    position: absolute;
+    z-index: -1;
+    inset: -1px -30%;
+    background: linear-gradient(90deg, transparent, var(--sweep) 12%, var(--sweep) 88%, transparent);
+    content: '';
+    transform: translateX(105%) skewX(-24deg);
+    transition: transform 0.6s cubic-bezier(0.5, 0, 0.3, 1);
+}
+
+.button:is(:hover, :focus-visible)::before {
+    transform: skewX(-24deg);
+    transition: none;
+    animation: button-sweep 0.6s cubic-bezier(0.5, 0, 0.3, 1);
+}
+
+@keyframes button-sweep {
+    from {
+        transform: translateX(-105%) skewX(-24deg);
+    }
+}
+
+/* З бірюзової у прозору. --under: колір того, на чому лежить кнопка. */
+.button--primary {
+    --sweep: var(--under, var(--ink));
+
+    background: var(--mint);
+    color: var(--ink);
+}
+
+.button--primary:is(:hover, :focus-visible) {
+    color: var(--mint);
+}
+
+/* З прозорої у бірюзову. */
+.button--ghost {
+    --sweep: var(--mint);
+
+    background: transparent;
+    color: var(--mint);
+}
+
+.button--ghost:is(:hover, :focus-visible) {
+    color: var(--ink);
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: progress;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button::before {
+        animation: none !important;
+    }
+}

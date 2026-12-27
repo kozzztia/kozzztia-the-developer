@@ -1,0 +1,15 @@
+.not-found {
+    display: grid;
+    justify-items: center;
+    gap: 28px;
+    padding-top: 32px;
+    text-align: center;
+}
+
+.not-found .animation {
+    max-width: 680px;
+}
+
+.not-found h1 {
+    font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
+}

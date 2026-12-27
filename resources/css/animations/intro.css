@@ -1,0 +1,247 @@
+/* шари intro-1.svg … з public/assets/svg/animation */
+.intro__1 {
+    transform: translate(7%, -3%);
+    animation: intro-1 .3s ease-in-out .3s forwards, intro-blob 14s ease-in-out .6s infinite;
+    opacity: 0;
+    scale: 0.5;
+}
+
+@keyframes intro-1 {
+    0% {
+        opacity: 0;
+        scale: 0.5
+    }
+    100% {
+        opacity: 1;
+        scale: 1.1;
+    }
+}
+
+.intro__2 {
+    transform: translateY(0);
+    animation: intro2 .3s ease-in-out .6s forwards, intro-float 7s ease-in-out .9s infinite;
+    opacity: 0;
+}
+
+@keyframes intro2 {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    90% {
+        transform: translateY(2%);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.intro__3 {
+    transform: translateX(-100%);
+    transform-origin: 27% 38%;
+    animation: intro3 .3s ease-in-out .9s forwards, intro-rotate-forward 15s linear infinite;
+    opacity: 0;
+}
+
+@keyframes intro3 {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.intro__4 {
+    transform: translateX(-100%);
+    transform-origin: 75% 37%;
+    animation: intro4 .3s ease-in-out .92s forwards, intro-rotate-back 12s linear infinite;
+    opacity: 0;
+}
+
+@keyframes intro4 {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.intro__5 {
+    transform: translateX(100%);
+    transform-origin: 41% 55%;
+    animation: intro5 .3s ease-in-out .94s forwards, intro-rotate-forward 5s linear infinite;
+    opacity: 0;
+}
+
+@keyframes intro5 {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.intro__6 {
+    transform: translateX(100%);
+    transform-origin: 67% 54%;
+    animation: intro6 .3s ease-in-out .88s forwards, intro-rotate-back 10s linear infinite;
+    opacity: 0;
+}
+
+@keyframes intro6 {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.intro__7 {
+    transform: translateX(0);
+    animation: intro7 .3s ease-in-out 1.8s forwards, intro-scale 4s linear 2.2s infinite alternate, intro-drift-right 6s ease-in-out 2.2s infinite alternate;
+    opacity: 0;
+}
+
+@keyframes intro7 {
+    from {
+        opacity: 0;
+        scale: 0;
+    }
+    to {
+        opacity: 0.6;
+        scale: 1;
+    }
+}
+
+.intro__8 {
+    transform: translateX(0);
+    animation: intro8 .3s ease-in-out 1.6s forwards, intro-scale 5s linear 1.9s infinite alternate, intro-drift-up 3.5s ease-in-out 1.9s infinite alternate;
+    opacity: 0;
+}
+
+@keyframes intro8 {
+    from {
+        opacity: 0;
+        scale: 0;
+    }
+    to {
+        opacity: 0.6;
+        scale: 1;
+    }
+}
+
+.intro__9 {
+    transform: translateX(0);
+    animation: intro9 .3s ease-in-out 1.4s forwards, intro-scale 6s linear 1.6s infinite alternate, intro-drift-left 7s ease-in-out 1.6s infinite alternate;
+    opacity: 0;
+}
+
+@keyframes intro9 {
+    from {
+        opacity: 0;
+        scale: 0;
+    }
+    to {
+        opacity: 0.6;
+        scale: 1;
+    }
+}
+
+.intro__10 {
+    transform: translateY(0);
+    transform-origin: 62% 88%;
+    animation: intro10 .3s ease-in-out 1.2s forwards, intro-breathe 4s ease-in-out 1.6s infinite alternate;
+    opacity: 0;
+}
+
+@keyframes intro10 {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Спільні рухи: йдуть безкінечно після появи шарів. */
+@keyframes intro-rotate-forward {
+    to {
+        rotate: 360deg;
+    }
+}
+
+@keyframes intro-rotate-back {
+    to {
+        rotate: -360deg;
+    }
+}
+
+@keyframes intro-scale {
+    from {
+        scale: 1;
+    }
+    to {
+        scale: 0.9;
+    }
+}
+
+@keyframes intro-blob {
+    33% {
+        rotate: 5deg;
+        translate: 1.5% -1.5%;
+    }
+    66% {
+        rotate: -4deg;
+        translate: -1.5% 1%;
+    }
+}
+
+@keyframes intro-float {
+    50% {
+        translate: 0 -1.2%;
+    }
+}
+
+@keyframes intro-drift-right {
+    to {
+        translate: 4% -3%;
+    }
+}
+
+@keyframes intro-drift-up {
+    to {
+        translate: 1.5% -5%;
+    }
+}
+
+@keyframes intro-drift-left {
+    to {
+        translate: -4% 2.5%;
+    }
+}
+
+@keyframes intro-breathe {
+    from {
+        rotate: -1deg;
+    }
+    to {
+        rotate: 1.2deg;
+        scale: 1 1.015;
+    }
+}

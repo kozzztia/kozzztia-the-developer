@@ -1,0 +1,60 @@
+.project-page {
+    padding-top: clamp(32px, 5vw, 64px);
+}
+
+.project-page h1 {
+    margin-top: 16px;
+}
+
+.project-page__media {
+    max-height: 640px;
+    margin-top: 40px;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.project-page__media img {
+    max-height: 640px;
+    margin-inline: auto;
+}
+
+.project-page__columns {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px clamp(40px, 7vw, 96px);
+    margin-top: 40px;
+}
+
+.project-page__summary {
+    max-width: 58ch;
+    font-size: 1.15em;
+}
+
+.project-page__summary + .prose {
+    margin-top: 24px;
+}
+
+.project-page aside {
+    display: grid;
+    align-content: start;
+    gap: 12px;
+}
+
+.project-page dl {
+    margin-bottom: 12px;
+}
+
+.project-page dt {
+    color: var(--text-soft);
+}
+
+.project-page dd {
+    margin: 4px 0 16px;
+}
+
+@media (max-width: 760px) {
+    .project-page__columns {
+        grid-template-columns: 1fr;
+    }
+}

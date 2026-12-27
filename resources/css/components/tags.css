@@ -1,0 +1,13 @@
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tags li {
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: var(--surface-raised);
+    font-size: 0.875rem;
+    color: var(--mint-pale);
+}

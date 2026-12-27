@@ -1,0 +1,13 @@
+/* Поле світле, бо гвинти вертольота чорні. */
+.helicopter__field {
+    height: 420px;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background-color: var(--mint-pale);
+    background-image:
+        linear-gradient(rgb(2 14 12 / 0.09) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(2 14 12 / 0.09) 1px, transparent 1px);
+    background-position: center;
+    background-size: 28px 28px;
+    cursor: crosshair;
+}

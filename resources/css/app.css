@@ -1,0 +1,40 @@
+/* база */
+@import './base/fonts.css';
+@import './base/tokens.css';
+@import './base/reset.css';
+@import './base/typography.css';
+@import './base/layout.css';
+@import './base/motion.css';
+
+/* компоненти */
+@import './components/site-header.css';
+@import './components/site-footer.css';
+@import './components/triangles.css';
+@import './components/button.css';
+@import './components/field.css';
+@import './components/tags.css';
+@import './components/animation.css';
+@import './components/project-card.css';
+
+/* блоки: назва файлу = назва шаблону в views/blocks */
+@import './blocks/hero.css';
+@import './blocks/text-with-animation.css';
+@import './blocks/project-grid.css';
+@import './blocks/project-slider.css';
+@import './blocks/project-filter.css';
+@import './blocks/timeline.css';
+@import './blocks/helicopter.css';
+@import './blocks/animation-gallery.css';
+@import './blocks/contact.css';
+
+/* сторінки */
+@import './pages/project.css';
+@import './pages/not-found.css';
+
+/* рух шарів: назва файлу = motion у <x-animation> */
+@import './animations/intro.css';
+@import './animations/coding.css';
+@import './animations/learning.css';
+@import './animations/live.css';
+@import './animations/drone.css';
+@import './animations/error.css';

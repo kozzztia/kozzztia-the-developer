@@ -1,0 +1,93 @@
+/* шари learning-1.svg … з public/assets/svg/animation */
+.learning__1 {
+    animation: learning1 .5s ease-in-out .2s forwards;
+    opacity: 0;
+}
+
+@keyframes learning1 {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.learning__2 {
+    transform: scale(1);
+    animation: learning-show .7s ease-in-out forwards, learning2 10s ease-in-out infinite alternate 1.3s;
+    opacity: 0;
+    filter: drop-shadow(0 0 1px var(--mint));
+}
+
+@keyframes learning2 {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes learning-show {
+    0% {
+        transform: scale(2);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.learning__3 {
+    transform: translateY(-100%) translateX(0);
+    animation: learning3 .5s ease-in-out .7s forwards, learning-move 10s ease-in-out 1.5s infinite alternate;
+    opacity: 0;
+}
+
+@keyframes learning3 {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes learning-move {
+    0% {
+        transform: translateX(0) translateY(0);
+    }
+    25% {
+        transform: translateX(20px) translateY(-20px);
+    }
+    50% {
+        transform: translateX(0) translateY(-25px);
+    }
+    75% {
+        transform: translateX(-20px) translateY(0);
+    }
+    100% {
+        transform: translateX(0) translateY(25px);
+    }
+}
+
+.learning__4 {
+    transform: translateX(100%);
+    animation: learning4 .5s ease-in-out 1.5s forwards;
+    opacity: 0;
+}
+
+@keyframes learning4 {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

@@ -1,0 +1,217 @@
+[
+    {
+        "slug": "stolen-life",
+        "title": "Stolen Life",
+        "summary": "Документально-художній фотопроєкт, що розкриває життя звичайних українців, чиє життя було жорстоко перервано повномасштабним вторгненням Росії.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://stolenlife.org/",
+        "repo_url": null,
+        "image": "assets/img/projects/stolen-life.webp",
+        "is_featured": true,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 10,
+        "technologies": []
+    },
+    {
+        "slug": "i-love-my-bike",
+        "title": "I love my bike",
+        "summary": "Інтернет-магазин велосипедів, дипломний проєкт Beetroot Academy. Повноцінний e-commerce застосунок, побудований на Next.js, із серверними компонентами для оптимального завантаження даних. Реалізовано фільтрацію та пошук товарів, localStorage для збереження стану кошика між сесіями. Задеплоєно на Netlify із автоматичним CI/CD pipeline.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://i-love-my-bike.netlify.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/i-love-my-bike.webp",
+        "is_featured": true,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 20,
+        "technologies": [
+            "Next.js",
+            "TypeScript"
+        ]
+    },
+    {
+        "slug": "scooter",
+        "title": "Scooter",
+        "summary": "Лендинг електросамоката: лінії, що малюються під час завантаження, перемикач кольору моделі, вкладки з характеристиками, слайдер відгуків та форми у спливаючих вікнах. Авторська робота, не офіційний сайт Xiaomi.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://kozzztia.github.io/scooter/home/",
+        "repo_url": null,
+        "image": "assets/img/projects/scooter.webp",
+        "is_featured": true,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 21,
+        "technologies": [
+            "Twig",
+            "jQuery"
+        ]
+    },
+    {
+        "slug": "soon-2",
+        "title": "Новий проєкт",
+        "summary": "Місце для наступної роботи. Скоро тут з’явиться опис і посилання.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": null,
+        "repo_url": null,
+        "image": null,
+        "is_featured": true,
+        "is_placeholder": true,
+        "is_published": true,
+        "sort": 22,
+        "technologies": []
+    },
+    {
+        "slug": "timer",
+        "title": "Таймер",
+        "summary": "Інтерактивний таймер із вбудованим будильником — макет інтерфейсу з перемиканням між режимами відліку часу та встановлення сигналу.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/timer.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 40,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "pass-generator",
+        "title": "Генератор пароля",
+        "summary": "Генератор паролів із налаштуванням складності — інтерфейс із вибором рівня захисту, довжини та типу символів для створення надійних паролів.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/pass-generator.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 50,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "form",
+        "title": "Форма підбору відтінків кольорової схеми",
+        "summary": "Інтерфейс для генерації узгодженої палітри на основі одного базового кольору — відтінок (Hue) залишається єдиним для всіх змінних, змінюються лише насиченість (Saturation) і світлість (Lightness). Результат — готові CSS змінні для акценту, фону, тексту, рамок та hover-станів.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/form.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 60,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "weather",
+        "title": "Прогноз погоди",
+        "summary": "Навчальний проєкт для практики роботи з REST API — отримання актуальних даних про погоду за геолокацією або назвою міста, відображення температури, вологості та прогнозу в будь якому місті.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://kozzztia.github.io/weather-js-lesson/",
+        "repo_url": null,
+        "image": "assets/img/projects/weather.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 70,
+        "technologies": [
+            "JavaScript",
+            "REST API"
+        ]
+    },
+    {
+        "slug": "personal-card",
+        "title": "Картка профілю користувача",
+        "summary": "Картка користувача з контактами та соціальними мережами.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/personal-card.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 80,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "preloader",
+        "title": "Кастомні прелоадери",
+        "summary": "Набір індикаторів прогресу з різними стилями відображення та анімаціями.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/preloader.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 90,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "product-card",
+        "title": "Картка продукту",
+        "summary": "Інтерактивна картка продукту з перемиканням варіантів вигляду та вибором розміру.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/product-card.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 100,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "slug": "table",
+        "title": "Список користувачів",
+        "summary": "Таблиця керування клієнтами з фільтрацією статусу та додаванням нових записів.",
+        "body": null,
+        "role": null,
+        "year": null,
+        "url": "https://tailwind-sigma-nine.vercel.app/",
+        "repo_url": null,
+        "image": "assets/img/projects/table.webp",
+        "is_featured": false,
+        "is_placeholder": false,
+        "is_published": true,
+        "sort": 110,
+        "technologies": [
+            "Tailwind CSS"
+        ]
+    }
+]

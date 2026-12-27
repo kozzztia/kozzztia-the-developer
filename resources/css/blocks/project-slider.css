@@ -1,0 +1,141 @@
+@import 'swiper/css';
+
+.project-slider {
+    --fade: clamp(24px, 9vw, 150px);
+}
+
+/* Слайдер ширший за контент, а по краях картки розчиняються. */
+.project-slider__window {
+    margin-inline: calc(var(--gutter) * -1);
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+}
+
+.project-slider .swiper-slide {
+    width: min(300px, 74vw);
+    height: auto;
+}
+
+.project-slider .project-card {
+    height: 100%;
+    user-select: none;
+}
+
+/* Поки Swiper не завантажився або JS вимкнено, стрічку можна гортати пальцем. */
+.project-slider__window:not(.swiper-initialized) {
+    overflow-x: auto;
+}
+
+.project-slider__window:not(.swiper-initialized) .swiper-slide {
+    margin-right: 20px;
+}
+
+.project-slider__stage {
+    position: relative;
+}
+
+/* Стрілки по боках, поверх розчинених карток. */
+.project-slider__arrow {
+    position: absolute;
+    z-index: 2;
+    top: calc(50% - 26px);
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid var(--mint);
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--mint);
+    cursor: pointer;
+    transition: background 0.25s, color 0.25s, translate 0.3s var(--ease);
+}
+
+.project-slider__arrow--prev {
+    left: -14px;
+}
+
+.project-slider__arrow--next {
+    right: -14px;
+}
+
+.project-slider__arrow:hover {
+    background: var(--mint);
+    color: var(--ink);
+}
+
+.project-slider__arrow--prev:hover {
+    translate: -5px;
+}
+
+.project-slider__arrow--next:hover {
+    translate: 5px;
+}
+
+.project-slider__arrow .icon {
+    width: 18px;
+    height: 18px;
+}
+
+.project-slider__arrow--prev .icon {
+    rotate: 180deg;
+}
+
+.project-slider__dots {
+    display: flex;
+    justify-content: center;
+    min-height: 28px;
+    margin-top: 24px;
+}
+
+/* Сама точка маленька, а зона натискання 26px. */
+.project-slider__dots span {
+    --size: 1;
+
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 28px;
+    cursor: pointer;
+}
+
+.project-slider__dots span::before {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2d5a52;
+    content: '';
+    scale: var(--size);
+    transition: scale 0.4s var(--ease), background 0.4s;
+}
+
+/* Активна 2, сусідні 1.5, решта 1. */
+.project-slider__dots .swiper-pagination-bullet-active {
+    --size: 2;
+}
+
+.project-slider__dots .swiper-pagination-bullet-active + span,
+.project-slider__dots span:has(+ .swiper-pagination-bullet-active) {
+    --size: 1.5;
+}
+
+.project-slider__dots .swiper-pagination-bullet-active::before {
+    background: var(--mint);
+}
+
+.project-slider__dots .swiper-pagination-bullet-active + span::before,
+.project-slider__dots span:has(+ .swiper-pagination-bullet-active)::before,
+.project-slider__dots span:not(.swiper-pagination-bullet-active):hover::before {
+    background: #1a9d8a;
+}
+
+.project-slider__stage:not(:has(.swiper-initialized)) .project-slider__arrow {
+    visibility: hidden;
+}
+
+/* На телефоні гортають пальцем. */
+@media (max-width: 760px) {
+    .project-slider__arrow {
+        display: none;
+    }
+}

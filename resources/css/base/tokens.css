@@ -1,0 +1,21 @@
+:root {
+    color-scheme: dark;
+
+    --ink: #020e0c;
+    --surface: #071b18;
+    --surface-raised: #0c2723;
+    --line: #1a3d37;
+    --text: #eaf8f5;
+    --text-soft: #9dbbb5;
+    --mint: #1eebcd;
+    --mint-pale: #bdfbf1;
+    --violet: #a56ef4;
+    --danger: #ff8b8e;
+
+    --content: 1240px;
+    --gutter: clamp(20px, 5vw, 48px);
+    --section: clamp(72px, 10vw, 136px);
+    --radius: 14px;
+    --radius-small: 8px;
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
