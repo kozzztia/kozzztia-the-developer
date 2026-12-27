@@ -8,13 +8,11 @@
 
     <form class="contact__form" method="post" name="contact" data-contact
           @if ($static)
-              action="/" data-netlify="true" netlify-honeypot="bot-field"
+              action="/.netlify/functions/contact"
           @else
               action="{{ route('contact') }}"
           @endif>
-        @if ($static)
-            <input type="hidden" name="form-name" value="contact">
-        @else
+        @if (! $static)
             @csrf
         @endif
         <p class="visually-hidden" aria-hidden="true"><label>Не заповнюйте <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>

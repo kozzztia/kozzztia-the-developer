@@ -2,7 +2,7 @@
 
 return [
     /*
-     * true лише під час `php artisan site:export`: форма тоді працює через Netlify Forms,
+     * true лише під час `php artisan site:export`: форма тоді працює через функцію Netlify,
      * а не через Laravel.
      */
     'static' => false,

@@ -1,4 +1,4 @@
-/** Відправляє форму без перезавантаження: у Laravel або в Netlify Forms, залежно від action. */
+/** Відправляє форму без перезавантаження: у Laravel або у функцію Netlify, залежно від action. */
 export function initContact() {
     const form = document.querySelector('[data-contact]');
     if (!form) return;

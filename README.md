@@ -51,7 +51,7 @@ php artisan admin:create
 4. `php artisan telegram:connect` покаже рядок `TELEGRAM_CHAT_ID=…`, його теж у `.env`.
 5. Запустіть команду ще раз: бот напише вам.
 
-На готовому сайті заявки приймає Netlify, а в Telegram їх пересилає `netlify/functions/submission-created.mjs`. Додайте ті самі два ключі на Netlify: Project configuration → Environment variables, і зробіть новий деплой.
+На готовому сайті форму приймає функція `netlify/functions/contact.mjs` і одразу шле в Telegram. Додайте ті самі два ключі на Netlify: Project configuration → Environment variables, і зробіть новий деплой.
 
 ## Деплой
 
@@ -59,5 +59,4 @@ php artisan admin:create
 2. У репозиторії GitHub: Settings → Secrets and variables → Actions.
    - Secrets: `NETLIFY_AUTH_TOKEN` і `NETLIFY_SITE_ID` (на Netlify це Project ID)
    - Variables: `SITE_URL`, наприклад `https://kozzztia.netlify.app`
-3. На Netlify увімкніть Forms → Enable form detection.
-4. `git push` у гілку `main`.
+3. `git push` у гілку `main`.

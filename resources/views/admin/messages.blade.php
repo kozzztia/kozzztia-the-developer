@@ -1,6 +1,6 @@
 <x-admin.layout title="Повідомлення">
     <h1>Повідомлення</h1>
-    <p>Тут лише те, що надіслали через цей Laravel. Заявки зі статичного сайту на Netlify лежать у кабінеті Netlify, розділ Forms.</p>
+    <p>Тут лише те, що надіслали через цей Laravel. Заявки з готового сайту на Netlify приходять одразу в Telegram.</p>
 
     <ul class="rows">
         @forelse ($messages as $message)
